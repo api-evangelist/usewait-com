@@ -1,4 +1,4 @@
-# usewait-com
+# UseWait
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,126 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-usewait-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://usewait.com/
+UseWait provides an AI‑powered waitlist and early‑access page builder for product launches. It lets agents create waitlist pages, custom domains, referral programs, and email confirmations via API calls, eliminating manual dashboard steps. The platform offers a free tier with optional paid licensing for each waitlist, hosted on Cloudflare edge, and includes a full MCP tool for seamless integration.
+
+**Areas:** Waitlist Software · AI Page Builder · Cloudflare · Developer Tools
+
+## UseWait on APIs.io
+
+Everything profiled for UseWait is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/usewait-com/](https://apis.io/providers/usewait-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [UseWait API](https://apis.io/apis/usewait-com/usewait-com-api/) — UseWait API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-27); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [PatchApiV1EmailTemplatesRequest](https://apis.io/schemas/usewait-com/usewait-com-patch-api-v1-email-templates-request/)
+- [PatchApiV1WaitlistsRequest](https://apis.io/schemas/usewait-com/usewait-com-patch-api-v1-waitlists-request/)
+- [PostApiV1WaitlistsAcmeRoboticsDatabaseRequest](https://apis.io/schemas/usewait-com/usewait-com-post-api-v1-waitlists-acme-robotics-database-request/)
+- [PutApiV1WaitlistsAcmeRoboticsTurnstileRequest](https://apis.io/schemas/usewait-com/usewait-com-put-api-v1-waitlists-acme-robotics-turnstile-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Usewait Com Context](https://apis.io/jsonld/usewait-com/usewait-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [UseWait API Rules](https://apis.io/rules/usewait-com/usewait-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [UseWait Authentication](https://apis.io/security/usewait-com/usewait-com-authentication/)
+- [UseWait Domain Security](https://apis.io/security/usewait-com/usewait-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [UseWait Plans Pricing](https://apis.io/plans/usewait-com/usewait-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://usewait.com/)
+- [Documentation](https://docs.usewait.com/)
+- [Getting started](https://docs.usewait.com/quickstart)
+- [API reference](https://docs.usewait.com/reference/page-code)
+- [Pricing](https://docs.usewait.com/pricing)
+- [Support](https://usewait.com/help)
+- [Blog](https://usewait.com/blog)
+- [Terms of service](https://usewait.com/terms)
+- [Privacy policy](https://usewait.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 52.1** — developing · rubric 0.30.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 55.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 57.1 |
+| Access clarity | 51.5 |
+
+**Agent readiness 35.8** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/usewait-com/](https://apis.io/providers/usewait-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for UseWait: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/usewait-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
